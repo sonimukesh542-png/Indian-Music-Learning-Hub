@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Indian Music Learning Hub</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #fff5e8;
+  color: #34204b;
+}
+header {
+  background: #54258b;
+  color: white;
+  padding: 25px;
+}
+h1 { margin: 5px; }
+main { padding: 25px 12px; }
+.notes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+button {
+  background: #ffb52e;
+  border: 0;
+  border-radius: 12px;
+  padding: 18px;
+  font-size: 22px;
+  cursor: pointer;
+  min-width: 85px;
+}
+button:hover { background: #ffcf70; }
+footer {
+  padding: 20px;
+  background: #54258b;
+  color: white;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🎵 Indian Music Learning Hub</h1>
+<p>आओ संगीत सीखें!</p>
+</header>
+
+<main>
+<h2>सात शुद्ध स्वर</h2>
+<p>किसी भी स्वर पर क्लिक करके उसकी ध्वनि सुनें।</p>
+
+<div class="notes">
+<button onclick="playNote(261.63)">सा</button>
+<button onclick="playNote(293.66)">रे</button>
+<button onclick="playNote(329.63)">गा</button>
+<button onclick="playNote(349.23)">मा</button>
+<button onclick="playNote(392)">पा</button>
+<button onclick="playNote(440)">धा</button>
+<button onclick="playNote(493.88)">नि</button>
+</div>
+
+<h2>🎹 हमारा उद्देश्य</h2>
+<p>बच्चों को हिंदी में सुर, ताल और भारतीय संगीत सिखाना।</p>
+</main>
+
+<footer>
+<p>Made with ❤️ for music learners</p>
+</footer>
+
+<script>
+function playNote(frequency) {
+  const audio = new (window.AudioContext || window.webkitAudioContext)();
+  const oscillator = audio.createOscillator();
+  const gain = audio.createGain();
+
+  oscillator.frequency.value = frequency;
+  oscillator.type = "sine";
+  gain.gain.value = 0.15;
+
+  oscillator.connect(gain);
+  gain.connect(audio.destination);
+
+  oscillator.start();
+  gain.gain.exponentialRampToValueAtTime(
+    0.001, audio.currentTime + 0.8
+  );
+  oscillator.stop(audio.currentTime + 0.8);
+  oscillator.onended = () => audio.close();
+}
+</script>
+
+</body>
+</html>
