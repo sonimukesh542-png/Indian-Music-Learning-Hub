@@ -1,98 +1,197 @@
-
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Indian Music Learning Hub</title>
-<style>
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  text-align: center;
-  background: #fff5e8;
-  color: #34204b;
-}
-header {
-  background: #54258b;
-  color: white;
-  padding: 25px;
-}
-h1 { margin: 5px; }
-main { padding: 25px 12px; }
-.notes {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
-}
-button {
-  background: #ffb52e;
-  border: 0;
-  border-radius: 12px;
-  padding: 18px;
-  font-size: 22px;
-  cursor: pointer;
-  min-width: 85px;
-}
-button:hover { background: #ffcf70; }
-footer {
-  padding: 20px;
-  background: #54258b;
-  color: white;
-}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Indian Music Learning Hub - आओ संगीत सीखें</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: "Noto Sans Devanagari", Arial, sans-serif;
+      background-color: #fdf6e7;
+      color: #222222;
+      line-height: 1.6;
+      text-align: center;
+    }
+    header {
+      background-color: #5b2c83;
+      color: #ffffff;
+      padding: 28px 16px;
+    }
+    header h1 {
+      font-size: 1.9rem;
+      margin-bottom: 6px;
+    }
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.95;
+    }
+    main {
+      max-width: 800px;
+      margin: 24px auto;
+      padding: 0 16px;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 22px 16px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+      margin-bottom: 24px;
+    }
+    h2 {
+      color: #4a206b;
+      margin-bottom: 8px;
+      font-size: 1.5rem;
+    }
+    .hint {
+      color: #555555;
+      font-size: 0.98rem;
+      margin-bottom: 18px;
+    }
+    .swar-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 10px;
+    }
+    .swar-btn {
+      background-color: #f9b233;
+      color: #1f1f1f;
+      border: none;
+      border-radius: 12px;
+      width: 86px;
+      height: 76px;
+      font-size: 1.5rem;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 3px 0 #d48d11;
+      transition: transform 0.1s ease, background-color 0.15s ease;
+    }
+    .swar-btn:active,
+    .swar-btn.active {
+      transform: translateY(3px);
+      background-color: #ffca57;
+      box-shadow: 0 1px 0 #d48d11;
+    }
+    .status-text {
+      margin-top: 16px;
+      font-weight: bold;
+      color: #5b2c83;
+      min-height: 26px;
+      font-size: 1.08rem;
+    }
+    .info-box {
+      margin-top: 14px;
+      background-color: #faf3ff;
+      border: 1px solid #dfd0ee;
+      border-radius: 10px;
+      padding: 14px;
+      text-align: left;
+      color: #2c1642;
+      font-size: 0.98rem;
+    }
+    .goal-text {
+      font-size: 1.08rem;
+      color: #333333;
+      margin-top: 8px;
+    }
+    footer {
+      background-color: #5b2c83;
+      color: #ffffff;
+      padding: 16px;
+      margin-top: 32px;
+      font-size: 0.98rem;
+    }
+  </style>
 </head>
 <body>
+  <header>
+    <h1>🎵 Indian Music Learning Hub</h1>
+    <p>आओ संगीत सीखें!</p>
+  </header>
 
-<header>
-<h1>🎵 Indian Music Learning Hub</h1>
-<p>आओ संगीत सीखें!</p>
-</header>
+  <main>
+    <section class="card">
+      <h2>सात शुद्ध स्वर</h2>
+      <p class="hint">किसी भी स्वर पर क्लिक करके उसकी ध्वनि और परिचय देखें।</p>
 
-<main>
-<h2>सात शुद्ध स्वर</h2>
-<p>किसी भी स्वर पर क्लिक करके उसकी ध्वनि सुनें।</p>
+      <div class="swar-grid">
+        <button class="swar-btn" data-note="261.63" data-name="सा (षड्ज)" data-info="यह संगीत का आधार स्वर है। इसे 'सा' या पूरा नाम 'षड्ज' कहते हैं।">सा</button>
+        <button class="swar-btn" data-note="293.66" data-name="रे (ऋषभ)" data-info="यह दूसरा शुद्ध स्वर है। इसका पूरा नाम 'ऋषभ' है।">रे</button>
+        <button class="swar-btn" data-note="329.63" data-name="गा (गंधार)" data-info="यह तीसरा शुद्ध स्वर है। इसका पूरा नाम 'गंधार' है।">गा</button>
+        <button class="swar-btn" data-note="349.23" data-name="मा (मध्यम)" data-info="यह चौथा शुद्ध स्वर है। इसका पूरा नाम 'मध्यम' है।">मा</button>
+        <button class="swar-btn" data-note="392.00" data-name="पा (पंचम)" data-info="यह पाँचवाँ शुद्ध स्वर है। इसे 'पंचम' कहते हैं और यह अचल स्वर भी है।">पा</button>
+        <button class="swar-btn" data-note="440.00" data-name="धा (धैवत)" data-info="यह छठा शुद्ध स्वर है। इसका पूरा नाम 'धैवत' है।">धा</button>
+        <button class="swar-btn" data-note="493.88" data-name="नि (निषाद)" data-info="यह सातवाँ शुद्ध स्वर है। इसका पूरा नाम 'निषाद' है।">नि</button>
+      </div>
 
-<div class="notes">
-<button onclick="playNote(261.63)">सा</button>
-<button onclick="playNote(293.66)">रे</button>
-<button onclick="playNote(329.63)">गा</button>
-<button onclick="playNote(349.23)">मा</button>
-<button onclick="playNote(392)">पा</button>
-<button onclick="playNote(440)">धा</button>
-<button onclick="playNote(493.88)">नि</button>
-</div>
+      <p class="status-text" id="swarStatus"></p>
+      <div class="info-box" id="swarInfo">
+        किसी स्वर पर टैप करें—यहाँ उसका पूरा नाम और जानकारी दिखेगी।
+      </div>
+    </section>
 
-<h2>🎹 हमारा उद्देश्य</h2>
-<p>बच्चों को हिंदी में सुर, ताल और भारतीय संगीत सिखाना।</p>
-</main>
+    <section class="card">
+      <h2>🎹 हमारा उद्देश्य</h2>
+      <p class="goal-text">बच्चों को हिंदी में सुर, ताल और भारतीय संगीत सिखाना।</p>
+    </section>
+  </main>
 
-<footer>
-<p>Made with ❤️ for music learners</p>
-</footer>
+  <footer>
+    संगीत सीखने वालों के लिए प्यार से बनाया गया ❤️
+  </footer>
 
-<script>
-function playNote(frequency) {
-  const audio = new (window.AudioContext || window.webkitAudioContext)();
-  const oscillator = audio.createOscillator();
-  const gain = audio.createGain();
+  <script>
+    let audioCtx = null;
 
-  oscillator.frequency.value = frequency;
-  oscillator.type = "sine";
-  gain.gain.value = 0.15;
+    function playSwar(freq, label, info, btn) {
+      if (!audioCtx) {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        audioCtx = new AudioContextClass();
+      }
+      if (audioCtx.state === "suspended") {
+        audioCtx.resume();
+      }
 
-  oscillator.connect(gain);
-  gain.connect(audio.destination);
+      const now = audioCtx.currentTime;
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
 
-  oscillator.start();
-  gain.gain.exponentialRampToValueAtTime(
-    0.001, audio.currentTime + 0.8
-  );
-  oscillator.stop(audio.currentTime + 0.8);
-  oscillator.onended = () => audio.close();
-}
-</script>
+      osc.type = "triangle";
+      osc.frequency.setValueAtTime(freq, now);
 
+      gain.setValueAtTime(0.001, now);
+      gain.exponentialRampToValueAtTime(0.3, now + 0.03);
+      gain.exponentialRampToValueAtTime(0.001, now + 1.1);
+
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+
+      osc.start(now);
+      osc.stop(now + 1.15);
+
+      document.getElementById("swarStatus").textContent = "बज रहा है: " + label;
+      document.getElementById("swarInfo").textContent = info;
+
+      btn.classList.add("active");
+      setTimeout(() => {
+        btn.classList.remove("active");
+      }, 250);
+    }
+
+    document.querySelectorAll(".swar-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const freq = parseFloat(btn.getAttribute("data-note"));
+        const label = btn.getAttribute("data-name");
+        const info = btn.getAttribute("data-info");
+        playSwar(freq, label, info, btn);
+      });
+    });
+  </script>
 </body>
 </html>
