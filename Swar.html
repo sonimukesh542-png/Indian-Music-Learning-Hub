@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>शुद्ध, कोमल और तीव्र स्वर - Indian Music Learning Hub</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: "Noto Sans Devanagari", Arial, sans-serif;
+      background-color: #fdf6e7;
+      color: #222222;
+      line-height: 1.65;
+      text-align: center;
+    }
+    header {
+      background-color: #5b2c83;
+      color: #ffffff;
+      padding: 24px 16px;
+    }
+    header h1 {
+      font-size: 1.75rem;
+      margin-bottom: 6px;
+    }
+    header p {
+      font-size: 1.05rem;
+      opacity: 0.95;
+    }
+    .nav-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .nav-link {
+      background-color: #f9b233;
+      color: #1f1f1f;
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 0.95rem;
+    }
+    main {
+      max-width: 820px;
+      margin: 22px auto;
+      padding: 0 14px;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 20px 16px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+      margin-bottom: 22px;
+      text-align: left;
+    }
+    h2 {
+      color: #4a206b;
+      margin-bottom: 10px;
+      font-size: 1.4rem;
+      text-align: center;
+    }
+    .sub-hint {
+      color: #555555;
+      font-size: 0.96rem;
+      margin-bottom: 14px;
+      text-align: center;
+    }
+    .swar-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .swar-item {
+      background-color: #faf3ff;
+      border: 1px solid #dfd0ee;
+      border-radius: 10px;
+      padding: 12px;
+    }
+    .swar-item strong {
+      color: #4a206b;
+      font-size: 1.1rem;
+      display: block;
+      margin-bottom: 4px;
+    }
+    .sargam-box {
+      background-color: #fff8ea;
+      border: 1px solid #f2d49b;
+      border-radius: 12px;
+      padding: 14px;
+      margin-top: 12px;
+      text-align: center;
+    }
+    .sargam-notes {
+      font-size: 1.25rem;
+      font-weight: bold;
+      color: #2c1642;
+      margin: 8px 0 12px;
+    }
+    .play-btn {
+      background-color: #5b2c83;
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      padding: 10px 18px;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+      margin: 4px;
+    }
+    .play-btn:active {
+      background-color: #3f1c5d;
+    }
+    .status-msg {
+      margin-top: 12px;
+      text-align: center;
+      font-weight: bold;
+      color: #4a206b;
+      min-height: 24px;
+    }
+    footer {
+      background-color: #5b2c83;
+      color: #ffffff;
+      padding: 16px;
+      margin-top: 28px;
+      font-size: 0.96rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎵 स्वर ज्ञान: शुद्ध, कोमल व तीव्र</h1>
+    <p>Indian Music Learning Hub — अलग-अलग विषय, आसान समझ</p>
+    <div class="nav-bar">
+      <a class="nav-link" href="./">🏠 मुख्य पेज व हारमोनियम</a>
+      <a class="nav-link" href="./swar.html">🎼 स्वर और आरोह-अवरोह</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>सात शुद्ध स्वर</h2>
+      <p class="sub-hint">भारतीय संगीत में मुख्य सात स्वर होते हैं:</p>
+      <div class="swar-list">
+        <div class="swar-item"><strong>सा (षड्ज)</strong>आधार स्वर, इसे कभी कोमल या तीव्र नहीं किया जाता।</div>
+        <div class="swar-item"><strong>रे (ऋषभ)</strong>दूसरा शुद्ध स्वर; इसका कोमल रूप <strong>रे॒</strong> होता है।</div>
+        <div class="swar-item"><strong>गा (गंधार)</strong>तीसरा शुद्ध स्वर; इसका कोमल रूप <strong>ग॒</strong> होता है।</div>
+        <div class="swar-item"><strong>मा (मध्यम)</strong>चौथा शुद्ध स्वर; इसका तीव्र रूप <strong>म॑</strong> होता है।</div>
+        <div class="swar-item"><strong>पा (पंचम)</strong>पाँचवाँ अचल स्वर; सा की तरह यह भी विकृत नहीं होता।</div>
+        <div class="swar-item"><strong>धा (धैवत)</strong>छठा शुद्ध स्वर; इसका कोमल रूप <strong>ध॒</strong> होता है।</div>
+        <div class="swar-item"><strong>नि (निषाद)</strong>सातवाँ शुद्ध स्वर; इसका कोमल रूप <strong>नि॒</strong> होता है।</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>कोमल और तीव्र स्वर (5 विकृत स्वर)</h2>
+      <p class="sub-hint">शुद्ध स्वरों से थोड़ा नीचे या ऊपर के स्वर विकृत स्वर कहलाते हैं:</p>
+      <div class="swar-list">
+        <div class="swar-item"><strong>रे॒ (कोमल रे)</strong>शुद्ध रे से थोड़ा नीचे का स्वर।</div>
+        <div class="swar-item"><strong>ग॒ (कोमल गा)</strong>शुद्ध गा से थोड़ा नीचे का स्वर।</div>
+        <div class="swar-item"><strong>म॑ (तीव्र मा)</strong>शुद्ध मा से थोड़ा ऊँचा स्वर।</div>
+        <div class="swar-item"><strong>ध॒ (कोमल धा)</strong>शुद्ध धा से थोड़ा नीचे का स्वर।</div>
+        <div class="swar-item"><strong>नि॒ (कोमल नि)</strong>शुद्ध नि से थोड़ा नीचे का स्वर।</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>आरोह और अवरोह</h2>
+      <p class="sub-hint">स्वरों के चढ़ते क्रम को <strong>आरोह</strong> और उतरते क्रम को <strong>अवरोह</strong> कहते हैं।</p>
+
+      <div class="sargam-box">
+        <div><strong>आरोह (चढ़ता क्रम)</strong></div>
+        <div class="sargam-notes">सा — रे — गा — मा — पा — धा — नि — सां</div>
+        <button class="play-btn" id="btnAaroh">▶ आरोह सुनें</button>
+      </div>
+
+      <div class="sargam-box">
+        <div><strong>अवरोह (उतरता क्रम)</strong></div>
+        <div class="sargam-notes">सां — नि — धा — पा — मा — गा — रे — सा</div>
+        <button class="play-btn" id="btnAvroh">▶ अवरोह सुनें</button>
+      </div>
+
+      <p class="status-msg" id="sargamStatus">बटन दबाकर आरोह या अवरोह सुनें</p>
+    </section>
+  </main>
+
+  <footer>
+    संगीत सीखने वालों के लिए प्यार से बनाया गया ❤️
+  </footer>
+
+  <script>
+    let audioCtx = null;
+
+    function getCtx() {
+      if (!audioCtx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        audioCtx = new AC();
+      }
+      if (audioCtx.state === "suspended") {
+        audioCtx.resume();
+      }
+      return audioCtx;
+    }
+
+    function playSingleTone(freq, startOffset, duration) {
+      const ctx = getCtx();
+      const startTime = ctx.currentTime + startOffset;
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+
+      osc.type = "triangle";
+      osc.frequency.setValueAtTime(freq, startTime);
+
+      gain.gain.setValueAtTime(0.001, startTime);
+      gain.gain.exponentialRampToValueAtTime(0.28, startTime + 0.03);
+      gain.gain.exponentialRampToValueAtTime(0.001, startTime + duration);
+
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+
+      osc.start(startTime);
+      osc.stop(startTime + duration + 0.05);
+    }
+
+    const aarohNotes = [
+      { name: "सा", freq: 261.63 },
+      { name: "रे", freq: 293.66 },
+      { name: "गा", freq: 329.63 },
+      { name: "मा", freq: 349.23 },
+      { name: "पा", freq: 392.00 },
+      { name: "धा", freq: 440.00 },
+      { name: "नि", freq: 493.88 },
+      { name: "सां", freq: 523.25 }
+    ];
+
+    const avrohNotes = [...aarohNotes].reverse();
+
+    function playSequence(notesList, titleText) {
+      const statusEl = document.getElementById("sargamStatus");
+      statusEl.textContent = titleText + " बज रहा है...";
+
+      notesList.forEach((n, idx) => {
+        const delay = idx * 0.45;
+        playSingleTone(n.freq, delay, 0.38);
+        setTimeout(() => {
+          statusEl.textContent = titleText + " — स्वर: " + n.name;
+        }, delay * 1000);
+      });
+
+      setTimeout(() => {
+        statusEl.textContent = titleText + " पूरा हुआ";
+      }, notesList.length * 450 + 200);
+    }
+
+    document.getElementById("btnAaroh").addEventListener("click", () => {
+      playSequence(aarohNotes, "आरोह");
+    });
+
+    document.getElementById("btnAvroh").addEventListener("click", () => {
+      playSequence(avrohNotes, "अवरोह");
+    });
+  </script>
+</body>
+</html>
